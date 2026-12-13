@@ -1,8 +1,6 @@
-# BBC 2405 – Module 7: Mining Frequent Patterns, Associations and Correlations
+# Mining Frequent Patterns, Associations and Correlations
 
-**Group 2 | Business Data Mining and Warehousing**
-
-This repository contains the group's Jupyter notebook for analysing market-basket transactions using frequent-itemset mining and association-rule techniques.
+This repository contains the Jupyter notebook for analysing market-basket transactions using frequent-itemset mining and association-rule techniques.
 
 ## Project overview
 
@@ -13,7 +11,7 @@ The analysis demonstrates how a shop can identify products that frequently occur
 ## Contents
 
 - `Module_7_Colab_Simple_File_Load.ipynb` – integrated analysis notebook designed to run in Google Colab.
-- `duka_baskets.csv` – the dataset used by the notebook. Add this file to the repository if your group is permitted to share the assignment dataset.
+- `duka_baskets.csv` – the dataset used by the notebook. 
 
 ## Analysis included
 
@@ -61,16 +59,4 @@ The setup cell installs `mlxtend`. Google Colab provides the other commonly used
 - Run the notebook from top to bottom so that the shared variables and results are created in order.
 - Execution times depend on the runtime environment; use the timings produced by your own Colab run in the final report and presentation.
 - Review all outputs after running the notebook. The notebook should be tested from a fresh Colab runtime before final submission.
-- Replace the `Member 1`, `Member 2`, etc. placeholders in the notebook with the actual group members' names.
-- Association does not prove causation. Treat business recommendations as ideas to test and measure, not guaranteed outcomes.
-- Do not upload the dataset publicly unless your group has permission to share it.
-
-## Academic context
-
-**Course:** BBC 2405 – Business Data Mining and Warehousing  
-**Module:** 7 – Mining Frequent Patterns, Associations and Correlations  
-**Group:** 2
-
----
-
-*Prepared as a group coursework project. Update this README with the final group member names and any required institutional details before submission.*
+- Association does not prove causation. Treat business recommendations as ideas to test and measure not guaranteed outcomes.
